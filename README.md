@@ -1,5 +1,3 @@
-# Hi there, I'm Sébastien 👋
-
 ## 🚀 About Me
 
 I'm a researcher at the intersection of artificial intelligence and ambitious scientific challenges, currently working at [ETH Zürich](https://ethz.ch/) 🇨🇭 and [Google DeepMind](https://deepmind.google/).
